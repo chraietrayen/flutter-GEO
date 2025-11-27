@@ -1,0 +1,77 @@
+import '../models/country.dart';
+
+// Liste des pays avec leurs informations
+final List<Country> countriesList = [
+  Country(
+    nom: "France",
+    capitale: "Paris",
+    population: "67 millions",
+    superficie: "643 801 km²",
+    langues: "Français",
+    flagUrl: "assets/images/france.png",
+  ),
+  Country(
+    nom: "Tunisie",
+    capitale: "Tunis",
+    population: "12 millions",
+    superficie: "163 610 km²",
+    langues: "Arabe",
+    flagUrl: "assets/images/Tunisia_Big.png",
+  ),
+  Country(
+    nom: "Brésil",
+    capitale: "Brasília",
+    population: "215 millions",
+    superficie: "8 515 767 km²",
+    langues: "Portugais",
+    flagUrl: "assets/images/brazil.png",
+  ),
+  Country(
+    nom: "Italie",
+    capitale: "Rome",
+    population: "59 millions",
+    superficie: "301 340 km²",
+    langues: "Italien",
+    flagUrl: "assets/images/italy.png",
+  ),
+  Country(
+    nom: "Canada",
+    capitale: "Ottawa",
+    population: "39 millions",
+    superficie: "9 984 670 km²",
+    langues: "Anglais",
+    flagUrl: "assets/images/canada.png",
+  ),
+  Country(
+    nom: "Australie",
+    capitale: "Canberra",
+    population: "26 millions",
+    superficie: "7 692 024 km²",
+    langues: "Anglais",
+    flagUrl: "assets/images/australia.jpg",
+  ),
+  Country(
+    nom: "Allemagne",
+    capitale: "Berlin",
+    population: "84 millions",
+    superficie: "357 022 km²",
+    langues: "Allemand",
+    flagUrl: "assets/images/germany.png",
+  ),
+  Country(
+    nom: "Espagne",
+    capitale: "Madrid",
+    population: "47 millions",
+    superficie: "505 990 km²",
+    langues: "Espagnol",
+    flagUrl: "assets/images/spain.png",
+  ),
+  Country(
+    nom: "Afrique du Sud",
+    capitale: "Pretoria",
+    population: "60 millions",
+    superficie: "1 219 090 km²",
+    langues: "Afrikaans",
+    flagUrl: "assets/images/south-africa.png",
+  ),
+];
